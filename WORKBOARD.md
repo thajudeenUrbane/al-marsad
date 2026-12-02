@@ -32,7 +32,6 @@ Keep each row to one line. Status words: `claimed`, `building`, `in review (PR #
 | After the exhibition: full rebuild of `expeditions/dist` with its five downloads (terrain tiles, OpenITI Ibn Hishām text, HYG star CSV, astronomy-engine, Pillow); steps in exhibition-build-expeditions.md and exhibition-build-dist.md | none yet | [session_01MMFsjHHmzvhvLhM5s4NpnH](https://claude.ai/code/session_01MMFsjHHmzvhvLhM5s4NpnH) | `expeditions/` | needs the maintainer's OK for the downloads | 2026-10-24 |
 | Before raising CI's Playwright above 1.56.1: add a favicon to site/dist (or ignore its 404) for the interactive, observatory and lifelines checks; review/check_pages.py download wait times out on 1.62.1 | none yet | [session_01MMFsjHHmzvhvLhM5s4NpnH](https://claude.ai/code/session_01MMFsjHHmzvhvLhM5s4NpnH) | `site/`, `review/` | backlog (CI green today) | 2026-10-24 |
 | Maintainer calls from the exhibition: C7 Badr 313 tagged "attested" (expeditions/defs/expeditions.json:136); C8 "Who was there" → "Who the text places here" (expeditions/app/app.js:123); Atlas glosses on Khadīja's record; J2–J11 (exhibition-build-review.md); thawr.ttl sourceDate 256 AH; a scholar on the demo report's ascription; site/experiments.py wrap() adds a second charset to stories-50 (exhibition-build-p1-demo.md) | none | [session_01MMFsjHHmzvhvLhM5s4NpnH](https://claude.ai/code/session_01MMFsjHHmzvhvLhM5s4NpnH) | none | for the round-5 sheet | 2026-10-24 |
-| Note: what Three.js could still add to al-Marṣad (offline copy, time tower, 3D props, narrator floors), with costs; ideas only, the project is paused | `claude/threejs-ideas-note` | local Mac session (82a755f6) | `docs/handover/ideas-threejs.md` | claimed | 2026-12-03 |
 
 ## Built, not merged (check before building anything like these)
 
@@ -48,6 +47,7 @@ Keep each row to one line. Status words: `claimed`, `building`, `in review (PR #
 
 | Work | PR | Merged |
 |---|---|---|
+| Ideas note: what Three.js could still add to al-Marṣad (offline copy, time tower, 3D models, narrator floors), with costs; ideas only, the project is paused (`docs/handover/ideas-threejs.md`) | [#41](https://github.com/thajudeenUrbane/al-marsad/pull/41) | 2026-12-03 |
 | Blender pilot: headless Blender renders the Badr eve still (computed sky, provenance stamp, no figures) and a relief texture from `expeditions/dist/data`; `blender/check_fresh.py` in check_all.sh flags them stale when the data changes | [#40](https://github.com/thajudeenUrbane/al-marsad/pull/40) | 2026-11-03 |
 | Exhibition for a scholar-leader (meeting 24 Oct): the offline eight-hall walk in `exhibition/` and the P0 fixes (#38); the Hijrah demo and stories-50 from P1 (#39). After the meeting: the rest of P1 (`generation-1/`, `ontology/corpus`) and the full `expeditions/dist` rebuild, now the Hub's backlog rows under *In progress* | #38, #39 | 2026-10-24 |
 | Sky Atlas: the whole joined graph as one guided sky (onto main) | #31 | 2026-10-22 |
